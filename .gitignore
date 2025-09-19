@@ -1,0 +1,24 @@
+﻿# Archivos y carpetas temporales de Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Carpetas de compilación
+bin/
+obj/
+Debug/
+Release/
+[Bb]uild/
+
+# Archivos de configuración locales
+*.dbmdl
+*.jfm
+*.pdb
+*.cache
+*.log
+
+# Archivos de sistema
+*.DS_Store
+Thumbs.db
