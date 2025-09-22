@@ -1,5 +1,6 @@
 using FrontEnd_RyD_BodegaPro.Components;
 using FrontEnd_RyD_BodegaPro.Services;
+using Microsoft.AspNetCore.Components.Server.ProtectedBrowserStorage;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -9,10 +10,12 @@ builder.Services.AddRazorComponents()
 
 builder.Services.AddScoped(o => new HttpClient 
 {
-    BaseAddress = new Uri("https://fuzzy-meme-x5x5xj9pjjwwf99vr-3002.app.github.dev/ApiAutenticacion")
+    BaseAddress = new Uri("https://api-gateway-nodejs-ryd-miih.onrender.com/ApiAutenticacion")
 });
 
 builder.Services.AddScoped<AuthService>();
+
+builder.Services.AddScoped<ProtectedLocalStorage>();
 
 var app = builder.Build();
 

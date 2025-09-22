@@ -7,11 +7,11 @@ namespace FrontEnd_RyD_BodegaPro.Services
 {
     public class AuthService
     {
-        private readonly ProtectedBrowserStorage _localStorage;
+        private readonly ProtectedLocalStorage _localStorage;
         private readonly HttpClient _httpClient;
         private string? _token;
 
-        public AuthService(ProtectedBrowserStorage localStorage, HttpClient httpClient)
+        public AuthService(ProtectedLocalStorage localStorage, HttpClient httpClient)
         {
             _localStorage = localStorage;
             _httpClient = httpClient;
